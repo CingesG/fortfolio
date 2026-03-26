@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./*"],
+      "@/store/*": ["lib/store/*"],
+      "@/constants/*": ["lib/constants/*"],
+      "@/data/*": ["lib/data/*"],
+      "@/animations/*": ["lib/animations/*"],
+      "@/audio/*": ["lib/audio/*"]
+    }
+  }
+}

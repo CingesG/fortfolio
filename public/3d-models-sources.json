@@ -1,0 +1,146 @@
+[
+  {
+    "name": "Camera (Contact section)",
+    "category": "contact",
+    "source_url": "https://free3d.com/3d-models/camera",
+    "license": "Check free3d.com per model",
+    "glb_url": "Download GLB, save as public/models/camera.glb",
+    "notes": "Contact section 3D camera. See canvas/CameraModel.jsx."
+  },
+  {
+    "name": "Orb / Sphere (decorative)",
+    "category": "decor",
+    "source_url": "https://free3d.com/3d-models",
+    "license": "Check free3d.com",
+    "glb_url": "Save as public/models/floating-orb.glb",
+    "notes": "FloatingOrb.jsx — scene decoration."
+  },
+  {
+    "name": "Rings (decorative)",
+    "category": "decor",
+    "source_url": "https://free3d.com/3d-models",
+    "license": "Check free3d.com",
+    "glb_url": "Save as public/models/rings.glb",
+    "notes": "FloatingRings.jsx — scene decoration."
+  },
+  {
+    "name": "Rocket",
+    "category": "rocket",
+    "source_url": "https://poly.pizza/m/9awwTQWYux",
+    "license": "CC0 (Public Domain)",
+    "glb_url": "https://poly.pizza/m/9awwTQWYux/download?format=glb",
+    "notes": "Simple low-poly rocket in GLTF/FBX/OBJ formats, CC0 public domain. Place downloaded file as public/models/rocket.glb. No conversion needed."
+  },
+  {
+    "name": "Toy Rocket White and Red",
+    "category": "rocket",
+    "source_url": "https://www.cgtrader.com/free-3d-models/aircraft/other/toy-rocket-white-and-red",
+    "license": "Royalty Free (check terms)",
+    "glb_url": "Download from site (gltf available)",
+    "notes": "Cartoon rocket glTF ready with PBR materials. Might require login to download."
+  },
+  {
+    "name": "Rocket (High Poly, Simple, FREE)",
+    "category": "rocket",
+    "source_url": "https://sketchfab.com/3d-models/rocket-high-poly-simple-free-34eb9f0902f640a0a112e6f16261b755",
+    "license": "CC Attribution",
+    "glb_url": "Download via Sketchfab (gltf available after login)",
+    "notes": "High poly rocket model; requires attribution when used."
+  },
+  {
+    "name": "Rocket inspired in starship",
+    "category": "rocket",
+    "source_url": "https://www.cgtrader.com/free-3d-models/exterior/sci-fi-exterior/rocket-inspired-in-starship",
+    "license": "Royalty Free",
+    "glb_url": "glb/.gltf included direct on CGTrader",
+    "notes": "Low-poly rocket inspired by Starship, includes glb and other formats. No conversion needed."
+  },
+  {
+    "name": "Low-poly clouds",
+    "category": "environment",
+    "source_url": "https://www.cgtrader.com/free-3d-models/various/various-models/low-poly-clouds-free",
+    "license": "Allowed with conditions",
+    "glb_url": "Download glb from site",
+    "notes": "Cloud models (2 variants) in GLB/FBX/OBJ, easy environment assets."
+  },
+  {
+    "name": "Rocket (Sketchfab)",
+    "category": "rocket",
+    "source_url": "https://sketchfab.com/3d-models/rocket-7ac80b6d4701415a85e492ec24185a21",
+    "license": "CC Attribution (CC BY 4.0)",
+    "glb_url": "https://sketchfab.com/3d-models/rocket-7ac80b6d4701415a85e492ec24185a21",
+    "notes": "By Mehdi Shahsavan. 18.3k triangles. Use 'Download 3D Model' on page → choose glTF/GLB."
+  },
+  {
+    "name": "Sci-Fi Rocket",
+    "category": "rocket",
+    "source_url": "https://sketchfab.com/3d-models/sci-fi-rocket-cc03a630a1c24e62b64186588560cc55",
+    "license": "CC Attribution-NonCommercial",
+    "glb_url": "https://sketchfab.com/3d-models/sci-fi-rocket-cc03a630a1c24e62b64186588560cc55",
+    "notes": "By 3DHaupt. 880 triangles. Low-poly; download as GLB from Sketchfab."
+  },
+  {
+    "name": "Rocket (Cartoon)",
+    "category": "rocket",
+    "source_url": "https://sketchfab.com/3d-models/rocket-f09e09b402d84c0e81cbacca2365e1e3",
+    "license": "CC Attribution",
+    "glb_url": "https://sketchfab.com/3d-models/rocket-f09e09b402d84c0e81cbacca2365e1e3",
+    "notes": "By farooq.smurf. Cartoon style. Download 3D Model → glTF/GLB."
+  },
+  {
+    "name": "FREE SkyBox Mountain View",
+    "category": "environment",
+    "source_url": "https://sketchfab.com/3d-models/free-skybox-mountain-view-bf36a7600bcb4c3081aafc66197c2278",
+    "license": "CC Attribution",
+    "glb_url": "https://sketchfab.com/3d-models/free-skybox-mountain-view-bf36a7600bcb4c3081aafc66197c2278",
+    "notes": "Mountains, clouds, snow. 6K panoramic texture. Download as GLB."
+  },
+  {
+    "name": "FREE SkyBox Space Nebula",
+    "category": "environment",
+    "source_url": "https://sketchfab.com/3d-models/free-skybox-space-nebula-fa5c19c4f7cc4525a24b99425bd520c8",
+    "license": "CC Attribution",
+    "glb_url": "https://sketchfab.com/3d-models/free-skybox-space-nebula-fa5c19c4f7cc4525a24b99425bd520c8",
+    "notes": "Space nebula skybox. 6K texture. Good for space/stars background."
+  },
+  {
+    "name": "NASA CGI Moon Kit",
+    "category": "environment",
+    "source_url": "https://sketchfab.com/3d-models/nasa-cgi-moon-kit-1c496b3b57304526b5b9d1cf9c1087fc",
+    "license": "CC Attribution",
+    "glb_url": "https://sketchfab.com/3d-models/nasa-cgi-moon-kit-1c496b3b57304526b5b9d1cf9c1087fc",
+    "notes": "By Thomas Flynn. NASA hi-res. 1M faces — consider LOD for web. Download as GLB."
+  },
+  {
+    "name": "Moon",
+    "category": "environment",
+    "source_url": "https://sketchfab.com/3d-models/moon-5a917c638c1344d7af7e34e5d4122f72",
+    "license": "CC Attribution",
+    "glb_url": "https://sketchfab.com/3d-models/moon-5a917c638c1344d7af7e34e5d4122f72",
+    "notes": "By matousekfoto. 16K texture. Lighter alternative to NASA Moon."
+  },
+  {
+    "name": "Earth's Moon 3D Model (NASA)",
+    "category": "environment",
+    "source_url": "https://science.nasa.gov/resource/earths-moon-3d-model/",
+    "license": "NASA official, free for use (verify current terms)",
+    "glb_url": "https://science.nasa.gov/resource/earths-moon-3d-model/",
+    "notes": "Official NASA glTF/GLB (3.12 MB). Direct GLB download on page."
+  },
+  {
+    "name": "Holographic Interface 3D",
+    "category": "ui",
+    "source_url": "https://iconscout.com/3d-illustrations/holographic-interface",
+    "license": "IconScout free tier / royalty-free (check plan)",
+    "glb_url": "https://iconscout.com/3d-illustrations/holographic-interface",
+    "notes": "Holographic interface illustrations. Filter by glTF for download."
+  },
+  {
+    "name": "Rocket 3D Illustrations",
+    "category": "ui",
+    "source_url": "https://iconscout.com/3d-illustrations/rocket",
+    "license": "IconScout (free and premium)",
+    "glb_url": "https://iconscout.com/3d-illustrations/rocket",
+    "notes": "Rocket 3D in PNG, BLEND, glTF. Good for UI accents."
+  }
+]
